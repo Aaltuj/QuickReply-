@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "WriteMessageLLM (Package)": {
+      "commandName": "MsixPackage",
+      "doNotLaunchApp": true
+    },
+    "WriteMessageLLM (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

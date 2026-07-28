@@ -1,0 +1,72 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+[Aa]rtifacts/
+[Tt]est[Rr]esults/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# JetBrains Rider / IntelliJ
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# .NET tooling
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Coverage and test output
+coverage/
+coverage.*
+*.coverage
+*.coveragexml
+*.trx
+
+# Generated Windows packages
+[Aa]pp[Pp]ackages/
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.appxsym
+*.appxupload
+*.msixupload
+
+# Signing material and secrets
+*.pfx
+*.p12
+*.cer
+*.key
+*.pem
+*.secrets.json
+.env
+.env.*
+!.env.example
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
